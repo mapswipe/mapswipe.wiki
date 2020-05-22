@@ -1,7 +1,23 @@
-Aside from using the app...
+Aside from using the app... What follows assumes you're familiar enough with the app, so you've probably used it for about an hour or more. If not, we suggest you take some time to map a few more sessions, so you have a better understanding of what it's about.
 
-# Test the latest development version of the app
+MapSwipe is built and maintained by a small team of volunteers, and there is always more work than we can deal with. If you like what we're doing and feel like doing a bit more than mapping, here are a few ideas, depending on how much time you have.
 
-# Organize a MapSwipe-a-thon
+# Less than 15 minutes
 
-# 
+## Test the latest development version of the app
+
+We are constantly improving the app, and testing the latest and greatest on variety of phones is the best way to make sure that the next release will work for most of our users. [This page](https://github.com/mapswipe/mapswipe/wiki/How-to-test-the-development-version-of-MapSwipe) explains how to do it.
+
+# An hour or two
+
+## Create a tutorial
+
+## Spread the word
+
+# More time than that
+
+## Organize a MapSwipe-a-thon
+
+
+
+
