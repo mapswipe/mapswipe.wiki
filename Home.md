@@ -10,4 +10,4 @@ If you're interested in helping out the project, read on:
 - if you're a web developer or designer, you can help improve [our website](https://github.com/mapswipe/website/)
 - there are [many other ways to help](ways_to_help.md) the project, just pick one!
 
-In any case, you should probably also join our [slack group](https://mapswipe.slack.com) where the core team hangs out, and most discussions happen.
+In any case, you should probably also join our [slack group](https://join.slack.com/t/mapswipe/shared_invite/zt-8plrc8j9-4Y7kvxyOqIB0zbow13t3pw) where the core team hangs out, and most discussions happen.
