@@ -8,6 +8,10 @@ MapSwipe is built and maintained by a small team of volunteers, and there is alw
 
 We are constantly improving the app, and testing the latest and greatest on variety of phones is the best way to make sure that the next release will work for most of our users. [This page](https://github.com/mapswipe/mapswipe/wiki/How-to-test-the-development-version-of-MapSwipe) explains how to do it.
 
+## Translate the app into your language
+
+This can be done in small increments, you only need a few minutes to get started. [This page](Translating-the-app) tells you how to do it.
+
 # An hour or two
 
 ## Create a tutorial
