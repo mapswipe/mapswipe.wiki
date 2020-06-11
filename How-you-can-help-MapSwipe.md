@@ -10,7 +10,7 @@ We are constantly improving the app, and testing the latest and greatest on vari
 
 ## Translate the app into your language
 
-This can be done in small increments, you only need a few minutes to get started. [This page](Translating-the-app) tells you how to do it.
+This can be done in small increments, you only need a few minutes to get started. [This page](Translating-MapSwipe) tells you how to do it.
 
 # An hour or two
 
