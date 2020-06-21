@@ -22,6 +22,6 @@ This can be done in small increments, you only need a few minutes to get started
 
 ## Organize a MapSwipe-a-thon
 
-
+This [presentation](https://docs.google.com/presentation/d/1Dkvq6huQjwE9AvwJx99F3CG84yoGnhW4pjFogZx4J8c/edit?usp=sharing) has some extra information to give you some background on the bigger goals of MapSwipe, and how to get started.
 
 
