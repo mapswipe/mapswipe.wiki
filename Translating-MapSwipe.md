@@ -16,6 +16,12 @@ There are various parts you can help translating:
 - When your language reaches "100% translated", transifex will send your translations to the developers automatically, so your work can be integrated in the app.
 - That's it!
 
+## Some tips and common mistakes
+
+- Some text looks like `Level {{level}}`. The second part in `{{ }}` is a placeholder for a variable in the app. Do NOT translate it! For instance, in French, the correct translation of this string would be `Niveau {{level}}`. In the app, `{{level}}` will be replaced by your level value, to give something like `Level 6`.
+- Some of the strings have pairs of purple HTML markers with a number in them. Like above, these need to be kept in your translation and you usually should translate their content (unless the content is between braces `{{ }}` like above). See [this help page](https://docs.transifex.com/translation/html-files) for more details on the HTML markers.
+
 # Translating the website
 
-Coming soon :)
+Follow the same process as for the app. When you request to be part of the translation team on transifex, you will be able to translate both the app and the website (it does not mean you have to do both!).
+
