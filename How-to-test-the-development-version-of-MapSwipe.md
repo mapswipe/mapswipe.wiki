@@ -1,3 +1,5 @@
+[[Lire ces instructions en Français](https://github.com/mapswipe/mapswipe/wiki/Comment-tester-la-version-de-developpement-de-MapSwipe)]
+
 If you want to see the latest developments of the app, or to test a specific new feature, you can install the "development" version of the app.
 
 It can be used side by side with the normal ("production") app, so it won't affect your normal MapSwiping :)
