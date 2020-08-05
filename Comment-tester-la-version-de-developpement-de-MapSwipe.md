@@ -1,6 +1,6 @@
 [[Read these instructions in English](https://github.com/mapswipe/mapswipe/wiki/How-to-test-the-development-version-of-MapSwipe)]
 
-Pour voir les dernières évolutions du développement de l'appli, ou pour nous aider à tester une nouvelle fonctionnalité, vous pouvez installer la version de "développement" de MapSwipe.
+Pour voir les dernières évolutions du développement de l'appli, ou pour nous aider à tester une nouvelle fonctionnalité, vous pouvez installer la version de "développement" (aussi appelée "version de test") de MapSwipe.
 
 Vous pouvez l'utiliser en parallèle de l'application habituelle ("appli de production"), vous n'avez donc pas besoin de changer vos habitudes avec MapSwipe :)
 
