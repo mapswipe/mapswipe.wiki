@@ -12,18 +12,17 @@ Depuis votre smartphone, visitez la [page des versions de MapSwipe](https://gith
 
 Android devrait vous demander automatiquement si vous souhaitez installer l'application. Tapez sur "OK", et attendez que l'installation se termine.
 
-In some cases, you might need to allow your phone to install apps from "untrusted sources". The details vary, but [this article](https://www.maketecheasier.com/install-apps-from-unknown-sources-android/) should give you a good idea how to do it.
+Sur certains téléphones, vous devrez autoriser Android à installer des applications depuis des "sources inconnues". Les détails dépendent de votre téléphone, mais en général, allez dans "paramètres / Sécurité / Activer les sources inconnues".
 
-### iOS
+### iOS / iPhone
 
-If you have an iPhone, you first need to install an app called [TestFlight](https://apps.apple.com/us/app/testflight/id899247664) from the AppStore. It's an official Apple app, so you shouldn't have to worry about it.
+Si vous avez un iPhone, vous devez d'abord installer l'application [TestFlight](https://apps.apple.com/us/app/testflight/id899247664) disponible sur l'AppStore. C'est une application officielle d'Apple, donc pas d'inquiétude à avoir.
 
-Once installed, email us at [info@mapswipe.org](mailto:info@mapswipe.org) to request an invitation link to the test programme. Make sure to include your Apple ID (it's an email address) in your request.
+Une fois TestFlight installée, envoyez-nous un email à [info@mapswipe.org](mailto:info@mapswipe.org) pour demander une invitation à participer au programme de test. N'oubliez pas d'inclure votre Apple ID (qui doit être une adresse mail).
 
+## 2 - Exécuter l'appli
 
-## 2 - Run the app
-
-When you open the app, it will look exactly like the "normal" MapSwipe. This one runs on a separate server, so you will need to create an account on it first. You can use the same email/login as the normal app, or anything you want. This account will be completely separate from your "real" one, so your stats will be different, etc...
+Quand vous ouvrez l'appli, elle ressemble exactement à l'appli MapSwipe "normale". Celle-ci fonctionne avec un serveur indépendant, il vous faudra donc créer un nouveau compte avant de continuer. Vous pouvez utiliser le même nom d'utilisateur/email que dans l'appli normale, ou autre chose. Ce compte est complètement séparé de votre "vrai" compte, avec des statistiques différentes, etc...
 
 There is a variable number of projects available on the dev app, and you're welcome to try any of them. Just be aware that things may not be working as expected, or not at all.
 
