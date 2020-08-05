@@ -24,14 +24,15 @@ Une fois TestFlight installée, envoyez-nous un email à [info@mapswipe.org](mai
 
 Quand vous ouvrez l'appli, elle ressemble exactement à l'appli MapSwipe "normale". Celle-ci fonctionne avec un serveur indépendant, il vous faudra donc créer un nouveau compte avant de continuer. Vous pouvez utiliser le même nom d'utilisateur/email que dans l'appli normale, ou autre chose. Ce compte est complètement séparé de votre "vrai" compte, avec des statistiques différentes, etc...
 
-There is a variable number of projects available on the dev app, and you're welcome to try any of them. Just be aware that things may not be working as expected, or not at all.
+Vous verrez un nombre variable de projets disponibles dans l'appli de développement, n'hésitez pas à tester tout ce que vous voulez, vous ne pouvez rien "casser". Gardez juste à l'esprit que certaines fonctions peuvent ne pas fonctionner comme prévu, voire pas du tout.
 
-Do not think too much about the quality of your work here because it all gets thrown away every now and then!
+Ne vous inquiétez pas trop de la qualité de vos réponses dans cette appli, les réponses sont supprimées régulièrement. Cette appli est faite pour vérifier qu'elle fonctionne correctement, pas pour collecter des résultats.
 
-## 3 - Let us know
+## 3 - Tenez nous au courant
 
-Please let us know how things went, as your feedback directly helps us improve the app and make sure bugs don't make it to the wider public.
+Dites-nous comment ça marche pour vous. Vos retours nous sont extrêmement utiles pour améliorer l'application, et éviter que trop de bugs ne se retrouvent dans l'application de production et affectent plus d'utilisateurs.
 
-The best way to report on your findings is on [our issue tracker](https://github.com/mapswipe/mapswipe/issues). If this feels overwhelming, you can also email us at [info@mapswipe.org](mailto:info@mapswipe.org), but we might be slower at responding there.
+Le meilleur moyen de nous faire passer vos commentaires est [notre liste de tickets sur github](https://github.com/mapswipe/mapswipe/issues). 
+ Si github vous semble trop compliqué, vous pouvez aussi nous écrire un mail à [info@mapswipe.org](mailto:info@mapswipe.org), mais nous répondons généralement moins rapidement.
 
-Happy testing!
+Bons tests!
