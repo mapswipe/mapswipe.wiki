@@ -8,9 +8,9 @@ Vous pouvez l'utiliser en parallèle de l'application habituelle ("appli de prod
 
 ### Android
 
-From your phone, head to [the MapSwipe releases page](https://github.com/mapswipe/mapswipe/releases) on Github, and select the latest version ending in `-beta` (unless you've been asked to test a specific version). Expand the "Assets" dropdown just under it, and download the `app-dev-release.apk` onto your phone.
+Depuis votre smartphone, visitez la [page des versions de MapSwipe](https://github.com/mapswipe/mapswipe/releases) sur Github, et sélectionnez la dernière version `-beta` (sauf si vous avez eu une demande de tester une version spécifique). Cliquez sur "Assets" en-dessous du numéro de version qui vous intéresse, et téléchargez `app-dev-release.apk` sur votre téléphone.
 
-Android should automatically ask if you want to install this app. Just say ok, and you're all set.
+Android devrait vous demander automatiquement si vous souhaitez installer l'application. Tapez sur "OK", et attendez que l'installation se termine.
 
 In some cases, you might need to allow your phone to install apps from "untrusted sources". The details vary, but [this article](https://www.maketecheasier.com/install-apps-from-unknown-sources-android/) should give you a good idea how to do it.
 
