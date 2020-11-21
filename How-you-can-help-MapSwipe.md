@@ -2,6 +2,10 @@ Aside from using the app... What follows assumes you're familiar enough with the
 
 MapSwipe is built and maintained by a small team of volunteers, and there is always more work than we can deal with. If you like what we're doing and feel like doing a bit more than mapping, here are a few ideas, depending on how much time you have.
 
+In any case, it's probably a good idea to join our [Slack group](https://join.slack.com/t/mapswipe/shared_invite/zt-8plrc8j9-4Y7kvxyOqIB0zbow13t3pw) where we coordinate our work. Just join, say hi and tell us a little bit about yourself, and that you're looking to help out.
+
+The list below is by no means comprehensive, if you have any other ideas, let us know on Slack, and we can figure out the best way to do it with you.
+
 # Less than 15 minutes
 
 ## Test the latest development version of the app
@@ -18,10 +22,15 @@ This can be done in small increments, you only need a few minutes to get started
 
 ## Spread the word
 
+Write a blog post, share your thoughts on the project on your favourite social network, record a short video explaining how you use the app...
+
 # More time than that
 
 ## Organize a MapSwipe-a-thon
 
 This [presentation](https://docs.google.com/presentation/d/1Dkvq6huQjwE9AvwJx99F3CG84yoGnhW4pjFogZx4J8c/edit?usp=sharing) has some extra information to give you some background on the bigger goals of MapSwipe, and how to get started.
 
+## Fix a bug or add a feature
+
+If you can write code in Javascript or python, you can probably help with the issues listed under [the app repo](https://github.com/mapswipe/mapswipe/issues) or [the backend repo](github.com/mapswipe/python-mapswipe-workers/issues/).
 
