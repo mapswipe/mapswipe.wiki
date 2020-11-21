@@ -30,7 +30,15 @@ Write a blog post, share your thoughts on the project on your favourite social n
 
 This [presentation](https://docs.google.com/presentation/d/1Dkvq6huQjwE9AvwJx99F3CG84yoGnhW4pjFogZx4J8c/edit?usp=sharing) has some extra information to give you some background on the bigger goals of MapSwipe, and how to get started.
 
+## Help us manage the info@mapswipe.org inbox
+
+Yes, we just told you to write to it, but we do need help with replying to emails, as we get quite a lot of them. This is a great way to get to know the project, the team and plenty of other stuff. Just ping us on Slack if you're interested.
+
 ## Fix a bug or add a feature
 
 If you can write code in Javascript or python, you can probably help with the issues listed under [the app repo](https://github.com/mapswipe/mapswipe/issues) or [the backend repo](github.com/mapswipe/python-mapswipe-workers/issues/).
 
+
+# If you need proof of having done volunteering with us
+
+We do not have the capacity to do this properly, unfortunately, in part because MapSwipe is not a legal entity.
