@@ -41,4 +41,4 @@ If you can write code in Javascript or python, you can probably help with the is
 
 # If you need proof of having done volunteering with us
 
-We do not have the capacity to do this properly, unfortunately, in part because MapSwipe is not a legal entity.
+We do not have the capacity to do this properly, unfortunately, in part because MapSwipe is not a legal entity, but mostly because we're very short of time. You might want to check with [MissingMaps](https://missingmaps.org) as they might be able to take on volunteers in a more formal manner.
