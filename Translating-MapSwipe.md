@@ -1,8 +1,5 @@
-There are various parts you can help translating:
-- the app
-- the website
-- the training materials
-- etc...
+**Note:** Our priority right now is for translating the app. Transifex has a section for translating the website, but we are going to update the website soon - so please wait to translate the website section.
+
 
 # Translating the app
 
