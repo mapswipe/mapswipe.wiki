@@ -1,6 +1,3 @@
-**Note:** Our priority right now is for translating the app. Transifex has a section for translating the website, but we are going to update the website soon - so please wait to translate the website section.
-
-
 # Translating the app
 
 - Go to [our transifex page](https://www.transifex.com/mapswipe/mapswipe-app/)
